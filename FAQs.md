@@ -1,5 +1,3 @@
-# Frequently Asked Questions
-
 ### Why does code executed before super() get executed twice?
 Consider this code:
 
