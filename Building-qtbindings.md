@@ -18,4 +18,4 @@ Dynamically created by the extconf Rake task. The Makefile is created differentl
 * installqt - Windows Only. It copies all the Qt DLLs to the qtbin directory so the qtbindings-qt gem can be built
 
 ## cmake
-Called from the Makefile build target. To really understand cmake start with the cmake [about](http://www.cmake.org/cmake/project/about.html) website and keep digging. Basically it creates platform specific makefiles by parsing its own CMakeLists.txt files. Tcmake's top level makefile is ext/CMakeLists.txt. 
+Called from the Makefile build target. To really understand cmake start with the cmake [about](http://www.cmake.org/cmake/project/about.html) website and keep digging. Basically it creates platform specific makefiles by parsing its own CMakeLists.txt files. The top level cmake file is ext/CMakeLists.txt. This has been documented to help identify what's happening.
