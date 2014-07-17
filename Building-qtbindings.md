@@ -13,7 +13,9 @@ Dynamically created by the extconf Rake task. The Makefile is created differentl
 * makedirs - Create the build directories
 * clean - Remove the build artifacts
 * distclean - Remove the plugins and Qt DLLs
-* build - Build the native gem. This sets the compiler and make executable and the various -D defines. Finally it enters the ext/build directory and builds the executable.
-* install - Copies the platform specific build outputs to the bin and lib directories. Windows creates exe and DLLs 
+* build - Build the native gem. This sets the compiler and make executable. Then it calls cmake to create all the makefiles. Finally it enters the ext/build directory and builds.
+* install - Copies the platform specific build outputs to the bin and lib directories. Windows creates DLLs and Mac and Unix create shared libraries.
+* installqt - Windows Only. It copies all the Qt DLLs to the qtbin directory so the qtbindings-qt gem can be built
 
-
+## cmake
+Called from the Makefile build target. To really understand cmake start with the cmake [about](http://www.cmake.org/cmake/project/about.html) website and keep digging. Basically it creates platform specific makefiles by parsing its own CMakeLists.txt files. Tcmake's top level makefile is ext/CMakeLists.txt. 
