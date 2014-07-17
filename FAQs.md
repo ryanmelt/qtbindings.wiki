@@ -1,4 +1,4 @@
-### Why does code executed before super() get executed twice?
+### Why does code before super() in initialize() get executed twice?
 Consider this code:
 
     class MyWidget < Qt::Widget
